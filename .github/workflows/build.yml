@@ -2,8 +2,7 @@ name: ImmortalWrt v25.12.3 x86_64 Build
 
 on:
   workflow_dispatch:
-  push:
-    branches: [main, master]
+
 
 jobs:
   build:
